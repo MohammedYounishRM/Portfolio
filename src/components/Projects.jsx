@@ -5,6 +5,15 @@ import { FaGithub, FaFigma } from 'react-icons/fa';
 const projectsData = [
   {
     id: 1,
+    title: 'DawaCare',
+    subtitle: 'Fullstack Healthcare Web Application',
+    image: '/DawaCare.png',
+    description: 'Full-stack PERN medication adherence and caregiver coordination platform featuring patient and caregiver dashboards, rotational shift sheduling, snooze & missed dose tracking system.',
+    liveLink: 'https://dawacare-cf5d.onrender.com',
+    githubLink: 'https://github.com/MohammedYounishRM/DawaCare',
+  },
+  {
+    id: 2,
     title: 'Little Bloom - ECCE App',
     subtitle: 'Fullstack Web Application',
     image: '/little bloom.png',
@@ -13,7 +22,7 @@ const projectsData = [
     githubLink: 'https://github.com/MohammedYounishRM/Little_Bloom',
   },
   {
-    id: 2,
+    id: 3,
     title: 'Web OS',
     subtitle: 'Frontend Application',
     image: '/web os.png',
@@ -22,7 +31,7 @@ const projectsData = [
     githubLink: 'https://github.com/MohammedYounishRM/Web_OS',
   },
   {
-    id: 3,
+    id: 4,
     title: 'FLAMS Bridge',
     subtitle: 'Frontend Application',
     image: '/flams bridge.png',
@@ -31,7 +40,7 @@ const projectsData = [
     githubLink: 'https://github.com/MohammedYounishRM/Flams-Bridge_Project',
   },
   {
-    id: 4,
+    id: 5,
     title: 'Book Slap - API',
     subtitle: 'Backend and API',
     image: '/book slap.png',
@@ -40,7 +49,7 @@ const projectsData = [
     githubLink: 'https://github.com/MohammedYounishRM/Library-API',
   },
   {
-    id: 5,
+    id: 6,
     title: 'Cinema Intelligence',
     subtitle: 'Web Application',
     image: '/cinema intelligence.png',
@@ -49,7 +58,7 @@ const projectsData = [
     githubLink: 'https://github.com/MohammedYounishRM/Cinema_Intelligence',
   },
   {
-    id: 6,
+    id: 7,
     title: 'Mern Auth System',
     subtitle: 'Authentication & Security',
     image: '/mern auth.png',
@@ -58,7 +67,7 @@ const projectsData = [
     githubLink: 'https://github.com/MohammedYounishRM/Mern_Auth',
   },
   {
-    id: 7,
+    id: 8,
     title: 'Transliteration',
     subtitle: 'UI/UX Design',
     image: '/transliteration.png',
@@ -66,7 +75,7 @@ const projectsData = [
     figmaLink: 'https://www.figma.com/proto/ML0I49mMhRzCLAvFmYvryB/Transliteration-App-UI?node-id=1-2&p=f&t=c2pEa7pNgkTmtj2l-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2',
   },
   {
-    id: 8,
+    id: 9,
     title: 'Civix - Mobile Design',
     subtitle: 'Mobile App UI Design',
     image: '/civix.png',
@@ -74,7 +83,7 @@ const projectsData = [
     figmaLink: 'https://www.figma.com/proto/FeKo9L9mK3ZAkTObUdV6Vj/Civix?node-id=6-57&p=f&t=LNUtPNOUNcgGATwz-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A57',
   },
   {
-    id: 9,
+    id: 10,
     title: 'Civix - Web Design',
     subtitle: 'Web App UI Design',
     image: '/civix web.png',
